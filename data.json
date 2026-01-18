@@ -1,0 +1,162 @@
+[
+  {
+    "id": "1",
+    "name": "Toy Car Set",
+    "description": "Colorful toy car set for kids.",
+    "price": 1200,
+    "details": "This toy car set includes multiple brightly colored vehicles designed for small hands. The cars are made from durable, child-safe plastic and help improve hand-eye coordination and imaginative play.",
+    "image": "https://i.ibb.co.com/m55r3Nfv/toys.jpg"
+  },
+  {
+    "id": "2",
+    "name": "Action Figure",
+    "description": "Superhero action figure toy.",
+    "price": 1800,
+    "details": "A detailed superhero action figure with movable joints that allow kids to create exciting action scenes. Built with strong materials to withstand active play sessions.",
+    "image": "https://i.ibb.co.com/PZFdVWGP/toys3.jpg"
+  },
+  {
+    "id": "3",
+    "name": "Toy Blocks",
+    "description": "Creative building blocks for kids.",
+    "price": 1500,
+    "details": "These colorful building blocks encourage creativity and problem-solving skills. Children can build different shapes and structures while developing motor skills and spatial thinking.",
+    "image": "https://i.ibb.co.com/XxX1Q2s1/6951222.jpg"
+  },
+  {
+    "id": "4",
+    "name": "Wooden Puzzle",
+    "description": "Educational wooden puzzle.",
+    "price": 900,
+    "details": "An educational wooden puzzle designed to enhance cognitive development. The smooth wooden pieces are safe for kids and help improve memory, focus, and hand-eye coordination.",
+    "image": "https://i.ibb.co.com/93shjKtM/barrett-ward-1q-Qx3-LHa-YGg-unsplash.jpg"
+  },
+  {
+    "id": "5",
+    "name": "Toy Robot",
+    "description": "Battery-powered toy robot.",
+    "price": 2600,
+    "details": "This interactive toy robot features moving parts, lights, and sound effects. It encourages curiosity and imaginative play while providing hours of entertainment.",
+    "image": "https://i.ibb.co.com/sdYYjtRM/demo-app1.webp"
+  },
+  {
+    "id": "6",
+    "name": "Remote Car",
+    "description": "Remote controlled racing car.",
+    "price": 3500,
+    "details": "A high-speed remote controlled car designed for exciting racing action. Comes with responsive controls and a rechargeable battery for long play sessions.",
+    "image": "https://i.ibb.co.com/TDsdmjMS/jose-betancourt-NHIP7-M3-EB9w-unsplash.jpg"
+  },
+  {
+    "id": "7",
+    "name": "Stuffed Teddy",
+    "description": "Soft teddy bear toy.",
+    "price": 1400,
+    "details": "A soft and cuddly teddy bear made from premium plush fabric. Perfect for hugging, bedtime comfort, and emotional bonding for children.",
+    "image": "https://i.ibb.co.com/4wX3FFY3/luis-arias-Iaa-I7-UIv-E-unsplash.jpg"
+  },
+  {
+    "id": "8",
+    "name": "Mini Train Set",
+    "description": "Toy train with tracks.",
+    "price": 2800,
+    "details": "This mini train set includes an engine, coaches, and tracks. It helps children understand basic motion concepts while encouraging imaginative storytelling.",
+    "image": "https://i.ibb.co.com/m55r3Nfv/toys.jpg"
+  },
+  {
+    "id": "9",
+    "name": "Toy Airplane",
+    "description": "Plastic toy airplane.",
+    "price": 1100,
+    "details": "A lightweight toy airplane designed for safe play. Ideal for pretend flying adventures and improving creative thinking.",
+    "image": "https://i.ibb.co.com/PZFdVWGP/toys3.jpg"
+  },
+  {
+    "id": "10",
+    "name": "Doll House",
+    "description": "Beautiful doll house set.",
+    "price": 4200,
+    "details": "A beautifully designed doll house with multiple rooms and furniture. Encourages role-playing, creativity, and social interaction among children.",
+    "image": "https://i.ibb.co.com/XxX1Q2s1/6951222.jpg"
+  },
+  {
+    "id": "11",
+    "name": "Toy Drum",
+    "description": "Mini drum for kids.",
+    "price": 950,
+    "details": "This toy drum introduces children to rhythm and music. Helps develop auditory skills and a sense of timing in a fun way.",
+    "image": "https://i.ibb.co.com/93shjKtM/barrett-ward-1q-Qx3-LHa-YGg-unsplash.jpg"
+  },
+  {
+    "id": "12",
+    "name": "Toy Kitchen Set",
+    "description": "Mini kitchen play set.",
+    "price": 3900,
+    "details": "A complete toy kitchen set that allows kids to imitate real cooking activities. Promotes creativity, role-playing, and social skill development.",
+    "image": "https://i.ibb.co.com/sdYYjtRM/demo-app1.webp"
+  },
+  {
+    "id": "13",
+    "name": "Kids Bicycle",
+    "description": "Small bicycle for kids.",
+    "price": 7500,
+    "details": "A sturdy kids bicycle designed with safety and comfort in mind. Features training wheels and strong brakes for beginner riders.",
+    "image": "https://i.ibb.co.com/TDsdmjMS/jose-betancourt-NHIP7-M3-EB9w-unsplash.jpg"
+  },
+  {
+    "id": "14",
+    "name": "Toy Camera",
+    "description": "Pretend play camera.",
+    "price": 1300,
+    "details": "A pretend play camera that encourages imagination and creativity. Perfect for role-playing and storytelling activities.",
+    "image": "https://i.ibb.co.com/4wX3FFY3/luis-arias-Iaa-I7-UIv-E-unsplash.jpg"
+  },
+  {
+    "id": "15",
+    "name": "Building Bricks",
+    "description": "Colorful building brick set.",
+    "price": 2100,
+    "details": "A versatile building brick set that allows children to create endless structures. Helps improve fine motor skills and creative thinking.",
+    "image": "https://i.ibb.co.com/m55r3Nfv/toys.jpg"
+  },
+  {
+    "id": "16",
+    "name": "Toy Guitar",
+    "description": "Kids toy guitar.",
+    "price": 1700,
+    "details": "A lightweight toy guitar designed for young music lovers. Encourages musical creativity and rhythm development.",
+    "image": "https://i.ibb.co.com/PZFdVWGP/toys3.jpg"
+  },
+  {
+    "id": "17",
+    "name": "Toy Truck",
+    "description": "Heavy-duty toy truck.",
+    "price": 1900,
+    "details": "A strong and durable toy truck perfect for construction play. Designed to handle rough use while stimulating imaginative scenarios.",
+    "image": "https://i.ibb.co.com/XxX1Q2s1/6951222.jpg"
+  },
+  {
+    "id": "18",
+    "name": "Toy Scooter",
+    "description": "Three-wheel scooter for kids.",
+    "price": 4800,
+    "details": "A stable three-wheel scooter that helps kids develop balance and coordination. Built with safety and smooth riding in mind.",
+    "image": "https://i.ibb.co.com/93shjKtM/barrett-ward-1q-Qx3-LHa-YGg-unsplash.jpg"
+  },
+  {
+    "id": "19",
+    "name": "Toy Dinosaur",
+    "description": "Realistic dinosaur figure.",
+    "price": 1600,
+    "details": "A realistic dinosaur toy with detailed design. Perfect for educational play, storytelling, and sparking curiosity about prehistoric life.",
+    "image": "https://i.ibb.co.com/sdYYjtRM/demo-app1.webp"
+  },
+  {
+    "id": "20",
+    "name": "Toy Plane Set",
+    "description": "Airport toy play set.",
+    "price": 3600,
+    "details": "A complete airport play set including a plane and runway. Encourages imaginative play and storytelling through travel-themed scenarios.",
+    "image": "https://i.ibb.co.com/TDsdmjMS/jose-betancourt-NHIP7-M3-EB9w-unsplash.jpg"
+  }
+]
